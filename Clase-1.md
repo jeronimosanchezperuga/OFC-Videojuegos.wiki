@@ -1,4 +1,4 @@
 ## Pixel Art
-[Aquí] (https://campus.ort.edu.ar/secundaria/belgrano/oportunidades/pixelart/destacados/1864653/home/trabajos-del-taller-2022) pueden ver algunos trabajos realizados en ediciones anteriores del taller.  
+[Aquí](https://campus.ort.edu.ar/secundaria/belgrano/oportunidades/pixelart/destacados/1864653/home/trabajos-del-taller-2022) pueden ver algunos trabajos realizados en ediciones anteriores del taller.  
 Vamos a trabajar con [Piskel](https://www.piskelapp.com/), que es una aplicación web que nos permite realizar con facilidad piezas de pixel art que podremos utilizar en nuestros videojuegos.  
 [Breve instructivo de Piskel](https://campus.ort.edu.ar/secundaria/belgrano/oportunidades/pixelart/articulo/1864732/instructivo-para-usar-piskel)
