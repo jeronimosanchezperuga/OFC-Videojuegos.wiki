@@ -4,4 +4,4 @@ Vamos a trabajar con [Piskel](https://www.piskelapp.com/), que es una aplicació
 [Breve instructivo de Piskel](https://campus.ort.edu.ar/secundaria/belgrano/oportunidades/pixelart/articulo/1864732/instructivo-para-usar-piskel)
   
 ### Actividades  
-![here](\..\..\..\..\Resources\Clase1\player-idle-1.png)
+![here](\OFC-Videojuegos\Resources\Clase1player-idle-1.png)
