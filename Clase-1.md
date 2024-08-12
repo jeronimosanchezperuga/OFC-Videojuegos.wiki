@@ -4,4 +4,7 @@ Vamos a trabajar con [Piskel](https://www.piskelapp.com/), que es una aplicació
 [Breve instructivo de Piskel](https://campus.ort.edu.ar/secundaria/belgrano/oportunidades/pixelart/articulo/1864732/instructivo-para-usar-piskel)
   
 ### Actividades  
-![1er fotograma de la animación del zorrito](https://github.com/jeronimosanchezperuga/OFC-Videojuegos/blob/main/Resources/Clase1/Zorrito-Grande.jpg)
+![1er fotograma de la animación del zorrito](https://github.com/jeronimosanchezperuga/OFC-Videojuegos/blob/main/Resources/Clase1/Zorrito-Grande.jpg)  
+Teniendo como referencia esta imagen vamos a crear elementos con los que pueda interactuar nuestro personaje: comida, herramientas, ropa, etc.  
+Es muy importante que la resolución de los elementos sea la misma, por eso vamos a crear un nuevo Piskel y nos vamos a asegurar que las propiedades Width y Height tengan un valor de 32.
+![32](Resources/Clase1/Resize_32.jpg)
