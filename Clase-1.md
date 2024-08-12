@@ -3,4 +3,5 @@
 Vamos a trabajar con [Piskel](https://www.piskelapp.com/), que es una aplicación web que nos permite realizar con facilidad piezas de pixel art que podremos utilizar en nuestros videojuegos.  
 [Breve instructivo de Piskel](https://campus.ort.edu.ar/secundaria/belgrano/oportunidades/pixelart/articulo/1864732/instructivo-para-usar-piskel)
   
-### Actividades
+### Actividades  
+![](Resources\Clase1\player-idle-1.png)
