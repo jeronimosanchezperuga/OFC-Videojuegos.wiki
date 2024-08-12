@@ -4,4 +4,4 @@ Vamos a trabajar con [Piskel](https://www.piskelapp.com/), que es una aplicació
 [Breve instructivo de Piskel](https://campus.ort.edu.ar/secundaria/belgrano/oportunidades/pixelart/articulo/1864732/instructivo-para-usar-piskel)
   
 ### Actividades  
-![here](Resources/Clase1/player-idle-1.png)
+![1er fotograma de la animación del zorrito](https://github.com/jeronimosanchezperuga/OFC-Videojuegos/blob/main/Resources/Clase1/player-idle-1.png)
